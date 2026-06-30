@@ -1,0 +1,5 @@
+# Analysis tools (gen_forwarders.py, recon.py, wdis.py, callers.py, dataxref.py)
+# Install with:  uv pip install -r tools/requirements.txt
+#            or: pip install -r tools/requirements.txt
+pefile>=2023.2.7
+capstone>=5.0.0
