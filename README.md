@@ -1,7 +1,7 @@
 # Warpath 21st Century Invest-All & Auto-Investor Mod
 
-A tiny quality-of-life mod for **Warpath: 21st Century** (the freeware
-re-release of Warpath 97). It adds two long-requested investment
+A tiny quality-of-life mod for [**Warpath: 21st Century**][warpath] (the
+freeware re-release of Warpath 97). It adds two long-requested investment
 conveniences without modifying the game executable:
 
 - **Invest All**: one click invests in all six industries on the current
@@ -57,3 +57,4 @@ See the repository's **Releases** for a ready-to-drop-in `winmm.dll`.
 
 
 [w64devkit]: https://github.com/skeeto/w64devkit
+[warpath]: http://www.synthetic-reality.com/warpath32.htm
